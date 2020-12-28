@@ -6,11 +6,11 @@
 
 然後點擊按鈕進入界面
 
-![](https://media.discordapp.net/attachments/786944895138005033/793128318051549184/unknown.png)
+![](https://media.discordapp.net/attachments/786944895138005033/791263980110086154/unknown.png)
 
 界面如下
 
-![](https://media.discordapp.net/attachments/786944895138005033/792788254205673513/unknown.png)
+![](https://media.discordapp.net/attachments/786944895138005033/793128318051549184/unknown.png)
 
 你的插件就這樣安裝完成了！
 
