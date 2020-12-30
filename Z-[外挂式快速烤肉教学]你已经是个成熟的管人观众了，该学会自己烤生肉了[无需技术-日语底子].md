@@ -15,6 +15,14 @@
 
 ### 你好，有的！现在将介绍一下如何作为管人观众进行快速烤肉
 
+<details>
+<summary>阅读前的声明</summary>
+
+本篇文章主要内容是是 **野生烤肉** ，而不是 **制作熟肉** ，毕竟同传字幕这种东西，漏翻和错翻是很常见的，並不适合作为字幕组这种专业翻译团队的熟肉。
+因此提供的方法只有插入弹幕和转换bcc字幕以添加CC字幕两种，並没有转换成ass字幕文件的功能。
+
+</details>
+
 ## 事前准备
 
 - [bilibili-jimaku-filter](https://github.com/eric2788/bilibili-jimaku-filter) 同传字幕过滤插件(需要安装)  或者  [Matsuri ICU 网站](https://matsuri.icu/)(无需安装)
