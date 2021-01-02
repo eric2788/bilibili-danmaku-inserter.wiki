@@ -6,11 +6,11 @@
 
 然後點擊按鈕進入界面
 
-![](https://media.discordapp.net/attachments/786944895138005033/791263980110086154/unknown.png)
+[![spny4g.png](https://s3.ax1x.com/2021/01/03/spny4g.png)](https://imgchr.com/i/spny4g)
 
 界面如下
 
-![](https://media.discordapp.net/attachments/786944895138005033/793128318051549184/unknown.png)
+[![spnsUS.png](https://s3.ax1x.com/2021/01/03/spnsUS.png)](https://imgchr.com/i/spnsUS)
 
 你的插件就這樣安裝完成了！
 
