@@ -4,16 +4,16 @@
 
 點進你欲選擇的頻道和直播記錄
 
-![](https://media.discordapp.net/attachments/786944895138005033/793138955436032030/unknown.png)
+[![spOtFU.png](https://s3.ax1x.com/2021/01/03/spOtFU.png)](https://imgchr.com/i/spOtFU)
 
-![](https://media.discordapp.net/attachments/786944895138005033/793139232968409099/unknown.png)
+[![spONYF.png](https://s3.ax1x.com/2021/01/03/spONYF.png)](https://imgchr.com/i/spONYF)
 
 然後根據下圖下載
 
-![](https://media.discordapp.net/attachments/786944895138005033/793139376476782612/unknown.png)
+[![spOUW4.png](https://s3.ax1x.com/2021/01/03/spOUW4.png)](https://imgchr.com/i/spOUW4)
 
 ### 第二步: 到 bilibili-danmaku-inserter 進行轉換
 
-![](https://media.discordapp.net/attachments/786944895138005033/793139731020906496/unknown.png)
+[![spOdSJ.png](https://s3.ax1x.com/2021/01/03/spOdSJ.png)](https://imgchr.com/i/spOdSJ)
 
 出現json檔案則為轉換完成。
