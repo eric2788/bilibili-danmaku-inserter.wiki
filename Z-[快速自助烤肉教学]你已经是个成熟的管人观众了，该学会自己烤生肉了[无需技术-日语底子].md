@@ -29,7 +29,7 @@ _本文章採用GITHUB作為圖床,大陸同胞可以到[NGA這邊](https://ngab
 
 ## 事前准备
 
-- [bilibili-jimaku-filter](https://github.com/eric2788/bilibili-jimaku-filter) 同传字幕过滤插件(需要安装)  或者  [Matsuri ICU 网站](https://matsuri.icu/)(无需安装)
+- [bilibili-jimaku-filter](https://github.com/eric2788/bilibili-jimaku-filter) 同传字幕过滤插件(需要安装)  /  [Matsuri ICU 网站](https://matsuri.icu/)(无需安装) / / [弹幕姬](https://www.danmuji.org/)(我寻思有观众会用这个录制?)(需要安装)
 - [bilibili-danmaku-inserter](https://github.com/eric2788/bilibili-danmaku-inserter) 外挂式自助烤肉机插件(需要安装)
 
 ## 第一步: 下载字幕记录档案
@@ -67,6 +67,17 @@ _本文章採用GITHUB作為圖床,大陸同胞可以到[NGA這邊](https://ngab
 ![](https://media.discordapp.net/attachments/786944895138005033/793844647280902154/unknown.png)
 
 ### 3. 你现在拥有一个来源档案了，先把他保存。
+
+</details>
+
+<details>
+<summary>透过弹幕姬</summary>
+
+umm 我没用过弹幕姬，所以...也不知怎么导出的
+
+但导出后其格式应该是类似这个样子的
+
+![](https://media.discordapp.net/attachments/415882741092057088/798940638216454154/xml.png)
 
 </details>
 
