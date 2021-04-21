@@ -10,10 +10,10 @@
 
 然後根據下圖下載
 
-[![spOUW4.png](https://s3.ax1x.com/2021/01/03/spOUW4.png)](https://imgchr.com/i/spOUW4)
+[![spOdSJ.png](https://z3.ax1x.com/2021/01/03/spOdSJ.png)](https://imgchr.com/i/spOdSJ)
 
 ### 第二步: 到 bilibili-danmaku-inserter 進行轉換
 
-[![spOdSJ.png](https://z3.ax1x.com/2021/01/03/spOdSJ.png)](https://imgchr.com/i/spOdSJ)
+[![spOUW4.png](https://z3.ax1x.com/2021/01/03/spOUW4.png)](https://imgchr.com/i/spOUW4)
 
 出現json檔案則為轉換完成。
