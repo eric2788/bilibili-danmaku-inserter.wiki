@@ -6,11 +6,11 @@
 
 然後點擊按鈕進入界面
 
-[![spny4g.png](https://s3.ax1x.com/2021/01/03/spny4g.png)](https://imgchr.com/i/spny4g)
+[![spny4g.png](https://z3.ax1x.com/2021/01/03/spny4g.png)](https://imgchr.com/i/spny4g)
 
 界面如下
 
-[![spnsUS.png](https://s3.ax1x.com/2021/01/03/spnsUS.png)](https://imgchr.com/i/spnsUS)
+[![spnsUS.png](https://z3.ax1x.com/2021/01/03/spnsUS.png)](https://imgchr.com/i/spnsUS)
 
 你的插件就這樣安裝完成了！
 
