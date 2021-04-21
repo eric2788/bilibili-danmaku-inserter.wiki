@@ -14,6 +14,6 @@
 
 ### 第二步: 到 bilibili-danmaku-inserter 進行轉換
 
-[![spOdSJ.png](https://s3.ax1x.com/2021/01/03/spOdSJ.png)](https://imgchr.com/i/spOdSJ)
+[![spOdSJ.png](https://z3.ax1x.com/2021/01/03/spOdSJ.png)](https://imgchr.com/i/spOdSJ)
 
 出現json檔案則為轉換完成。
